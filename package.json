@@ -8,8 +8,8 @@
     "@mui/icons-material": "^5.10.16",
     "@mui/material": "^5.10.16",
     "@mui/x-date-pickers": "^5.0.9",
-    "@sendbird/chat": "^4.1.1",
-    "@sendbird/uikit-react": "^3.2.5",
+    "@sendbird/chat": "^4.22.0",
+    "@sendbird/uikit-react": "^3.17.12",
     "dayjs": "^1.11.6",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
